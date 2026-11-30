@@ -1,9 +1,3 @@
-<div align="center">
-
-<a href="https://github.com/rtynbirf/task-graph-propagator"><img src="banner.png" width="100%" alt="task-graph-propagator — штандарт мастерской в каноне ORNAMENTAL MYTHO-REALISM"></a>
-
-</div>
-
 <!--ФОРЖ:МУЗА:НАЧАЛО-->
 <div align="center">
   <img src="https://cdn.jsdelivr.net/gh/rtynbirf/task-graph-propagator@main/repo-muse.svg" width="100%" alt="Муза task-graph-propagator: мастерская ДРЕВО ЗАДАЧ, кузня ПОЛИМАТ, раунд 12 · REVE=РЕВО" />
@@ -19,8 +13,20 @@
 
 | ФАЙЛОВ | ПАПОК | КОММИТОВ | ОБНОВЛЕНО | РЕЛИЗОВ |
 |---:|---:|---:|---|---:|
-| 42 | 4 | 74 | 2026-11-28 | 1 |
+| 47 | 7 | 88 | 2026-11-30 | 1 |
 <!--ФОРЖ:ПАСПОРТ:КОНЕЦ-->
+
+# task-graph-propagator
+
+<div align="center">
+
+<a href="https://github.com/rtynbirf/task-graph-propagator"><img src="banner.png" width="100%" alt="task-graph-propagator — штандарт мастерской в каноне ORNAMENTAL MYTHO-REALISM"></a>
+
+</div>
+
+
+
+
 
 # task-graph-propagator
 
